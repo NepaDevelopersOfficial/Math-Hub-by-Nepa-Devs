@@ -1,0 +1,7 @@
+{
+  "name": "Math Hub By Nepa Devs",
+  "description": "A comprehensive math companion for students featuring AI-powered formula search, step-by-step problem solving, and a built-in scientific calculator.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
